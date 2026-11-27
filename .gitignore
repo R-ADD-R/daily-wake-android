@@ -1,0 +1,12 @@
+/build/
+/.dailywake-build-*/
+/.gradle/
+/.idea/
+/local.properties
+/.env
+*.apk
+*.aab
+*.jks
+*.keystore
+*.p12
+*-keystore-password.txt
